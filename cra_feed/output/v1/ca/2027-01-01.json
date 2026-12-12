@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "jurisdiction": "CA",
   "effective_date": "2027-01-01",
-  "published_at": "2026-12-09T18:42:54Z",
+  "published_at": "2026-12-12T00:58:43Z",
   "source_urls": [
     "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4127-payroll-deductions-formulas.html",
     "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4127-payroll-deductions-formulas/t4127-jan.html",
@@ -400,5 +400,5 @@
       "k1p": 1080.26
     }
   },
-  "checksum_sha256": "73272db58af988509a0318951c7da184afc85d97db4b00a3280fe6217b22d152"
+  "checksum_sha256": "3f8f35a1fdae87df5614b60d792cf265953d7b988a149806ed4308412a0c3f1f"
 }
